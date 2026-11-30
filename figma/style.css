@@ -127,3 +127,48 @@ h1 em {
   line-height: 1;
 }
 
+/* Divider */
+.divider {
+  border: none;
+  height: 3px;
+  background: white;
+  margin: 10px 0 18px;
+}
+
+/* Information */
+.information {
+  padding: 0 7px;
+}
+
+.intro {
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+.information h2 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.contact-info {
+  color: white;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-left: 5px;
+}
+
+.opening-hours {
+  margin: 15px 5px 0;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.opening-hours h3 {
+  font-size: 13px;
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
