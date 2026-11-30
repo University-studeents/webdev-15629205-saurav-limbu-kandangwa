@@ -63,3 +63,67 @@ body {
   font-size: 14px;
 }
 
+/* Main Heading */
+.breadcrumb {
+  font-size: 11px;
+  font-weight: bold;
+  margin: 15px 0 8px;
+}
+
+.category {
+  color: #e4aaff;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  margin-left: 35px;
+  margin-bottom: 5px;
+}
+
+h1 {
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: clamp(30px, 5vw, 42px);
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+h1 em {
+  font-style: italic;
+}
+
+/* Navigation Cards */
+.nav-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin: 0 5px 12px;
+}
+
+.nav-card {
+  background: white;
+  min-height: 58px;
+  padding: 10px 14px;
+  text-decoration: none;
+  color: black;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  font-size: 17px;
+  text-align: center;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-card:hover {
+  background: #e5f5ff;
+  transform: translateY(-3px);
+}
+
+.arrow {
+  font-family: Arial, sans-serif;
+  font-size: 35px;
+  line-height: 1;
+}
+
