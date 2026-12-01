@@ -338,3 +338,24 @@ h1 em {
   .opening-hours {
     font-size: 12px;
   }
+/* Mobile Footer */
+  .footer {
+    flex-direction: column;
+    gap: 25px;
+    padding-top: 20px;
+  }
+
+  .footer-right {
+    min-width: 0;
+  }
+
+  .footer-right h3 {
+    margin-bottom: 12px;
+  }
+
+  .gov {
+    text-align: left;
+    margin-top: 30px;
+  }
+
+}
