@@ -232,3 +232,109 @@ h1 em {
   margin-top: 65px;
 }
 
+/* Tablet */
+@media (max-width: 768px) {
+
+  .page {
+    padding: 30px 5%;
+  }
+
+  .nav-cards {
+    gap: 15px;
+  }
+
+  .nav-card {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .arrow {
+    font-size: 27px;
+  }
+
+  .intro {
+    font-size: 13px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+  body {
+    padding: 0;
+  }
+
+  .page {
+    padding: 22px 6%;
+  }
+
+  .header {
+    margin-bottom: 25px;
+  }
+
+  .logo {
+    font-size: 15px;
+  }
+
+  .help-btn {
+    padding: 12px 15px;
+    font-size: 12px;
+  }
+
+  .breadcrumb {
+    font-size: 10px;
+  }
+
+  .category {
+    margin-left: 10px;
+  }
+
+  h1 {
+    font-size: 29px;
+    margin-bottom: 20px;
+  }
+
+  /* Stack navigation buttons */
+  .nav-cards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 0 0 18px;
+  }
+
+  .nav-card {
+    width: 100%;
+    min-height: 55px;
+    font-size: 17px;
+    padding: 10px 18px;
+  }
+
+  .arrow {
+    font-size: 32px;
+  }
+
+  .divider {
+    margin-bottom: 20px;
+  }
+
+  .information {
+    padding: 0;
+  }
+
+  .intro {
+    font-size: 13px;
+    margin-bottom: 22px;
+  }
+
+  .information h2 {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .contact-info {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .opening-hours {
+    font-size: 12px;
+  }
